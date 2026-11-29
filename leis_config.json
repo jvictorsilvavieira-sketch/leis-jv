@@ -6,4 +6,5 @@
   {"id": "ch", "nome": "Lei dos Crimes Hediondos", "num": "Lei 8.072/1990", "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"},
   {"id": "to", "nome": "Lei de Tortura", "num": "Lei 9.455/1997", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"},
   {"id": "dr", "nome": "Lei de Drogas", "num": "Lei 11.343/2006", "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"}
+  {"id": "dr", "nome": "Código Penal", "num": "Decreto-Lei 2.848/1940", "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"}
 ]
