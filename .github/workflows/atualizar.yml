@@ -1,0 +1,24 @@
+name: Atualizar leis
+on:
+  schedule:
+    - cron: "0 9 * * *"   # todo dia, 06h no horário de Brasília
+  workflow_dispatch:       # permite rodar na mão pela aba Actions
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - run: python atualizar_leis.py
+      - name: Salvar leis.json
+        run: |
+          git config user.name "robo-leis"
+          git config user.email "robo-leis@users.noreply.github.com"
+          git add leis.json
+          git diff --cached --quiet || (git commit -m "Atualiza leis" && git push)
+
