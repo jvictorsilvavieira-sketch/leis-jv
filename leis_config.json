@@ -1,0 +1,9 @@
+[
+  {"id": "mp", "nome": "Lei Maria da Penha", "num": "Lei 11.340/2006", "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"},
+  {"id": "aa", "nome": "Lei de Abuso de Autoridade", "num": "Lei 13.869/2019", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13869.htm"},
+  {"id": "ed", "nome": "Estatuto do Desarmamento", "num": "Lei 10.826/2003", "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm"},
+  {"id": "je", "nome": "Lei dos Juizados Especiais", "num": "Lei 9.099/1995", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm"},
+  {"id": "ch", "nome": "Lei dos Crimes Hediondos", "num": "Lei 8.072/1990", "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"},
+  {"id": "to", "nome": "Lei de Tortura", "num": "Lei 9.455/1997", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"},
+  {"id": "dr", "nome": "Lei de Drogas", "num": "Lei 11.343/2006", "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"}
+]
