@@ -6,5 +6,11 @@
   {"id": "ch", "nome": "Lei dos Crimes Hediondos", "num": "Lei 8.072/1990", "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"},
   {"id": "to", "nome": "Lei de Tortura", "num": "Lei 9.455/1997", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"},
   {"id": "dr", "nome": "Lei de Drogas", "num": "Lei 11.343/2006", "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"},
-  {"id": "dr", "nome": "Código Penal", "num": "Decreto-Lei 2.848/1940", "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"}
+  {"id": "dr", "nome": "Código Penal", "num": "Decreto-Lei 2.848/1940", "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"},
+  {"id": "dr", "nome": "Código de Processo Penal", "num": "Decreto-Lei 3.689/1941", "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"},
+  {"id": "dr", "nome": "Constituição Federal", "num": "Constituição Federal de 1988", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+  {"id": "dr", "nome": "Código Civil", "num": "Lei 10.406/2002", "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"},
+  {"id": "dr", "nome": "Código de Processo Civil", "num": "Lei 13.105/2015", "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"},
+  {"id": "dr", "nome": "CLT", "num": "Decreto-Lei 5.452/1943", "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"},
+  {"id": "dr", "nome": "Código Tributário", "num": "Lei 5.172/1966", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"}
 ]
