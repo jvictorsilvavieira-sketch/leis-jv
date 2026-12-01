@@ -1,9 +1,9 @@
 // JG Concursos - service worker (funciona offline depois da primeira visita)
-const V = 'bjv-v46';
+const V = 'bjv-v47';
 const SHELL = ['./', 'index.html', 'app.html', 'manifest.webmanifest', 'icons/icon-192.png?v=4', 'icons/icon-512.png?v=4'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(V).then(c => Promise.all(SHELL.map(u => c.add(new Request(u, { cache: 'reload' }))))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
@@ -16,6 +16,22 @@ self.addEventListener('fetch', e => {
   const fonte = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
   if (mesmaOrigem && /venda\.html$/.test(url.pathname)) return;   // página de venda: sempre direto da rede
   if (!mesmaOrigem && !fonte) return;            // leis.json do GitHub etc. vão direto à rede
+  if (mesmaOrigem && (req.mode === 'navigate' || /(app|index)\.html$/.test(url.pathname))) {
+    // páginas do app: rede primeiro (304 barato se nada mudou); sem rede, usa a cópia guardada
+    e.respondWith(
+      caches.open(V).then(async c => {
+        try {
+          const r = await fetch(req, { cache: 'no-cache' });
+          if (r && r.ok) c.put(req, r.clone());
+          return r;
+        } catch (_) {
+          const hit = await c.match(req, { ignoreSearch: true });
+          return hit || c.match(url.pathname.endsWith('app.html') ? 'app.html' : 'index.html');
+        }
+      })
+    );
+    return;
+  }
   e.respondWith(
     caches.open(V).then(async c => {
       const hit = await c.match(req, { ignoreSearch: true });
